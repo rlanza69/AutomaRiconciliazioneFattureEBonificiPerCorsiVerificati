@@ -1,0 +1,655 @@
+{
+  "id": "c8155381-4570-4b2c-9ab5-3534f85ccdbf",
+  "version": "2.0",
+  "name": "AutomazionePerConciliazioneFatturaBonifico",
+  "url": "https://www.gestionaleaifes.it:8443/platform/admin/coursePaymentClose",
+  "tests": [{
+    "id": "0dac5885-ae3a-4e69-a764-e88844eef301",
+    "name": "Selezione fattura con corsi multipli e procedi",
+    "commands": [{
+      "id": "9ce2c4a7-e27b-4ead-b071-c3553ecfbcac",
+      "comment": "",
+      "command": "open",
+      "target": "/platform/a/index.htm",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b253df0f-9cb1-4367-81de-21ab2b47fb8c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cf3b84de-ed5d-41ae-9581-7744d074d639",
+      "comment": "",
+      "command": "type",
+      "target": "id=uid",
+      "targets": [
+        ["id=uid", "id"],
+        ["name=username", "name"],
+        ["css=#uid", "css:finder"],
+        ["xpath=//input[@id='uid']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "roxanab"
+    }, {
+      "id": "9a62dea7-5f33-494f-809f-7974843c852e",
+      "comment": "",
+      "command": "type",
+      "target": "id=ps",
+      "targets": [
+        ["id=ps", "id"],
+        ["css=#ps", "css:finder"],
+        ["xpath=//input[@id='ps']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "010813"
+    }, {
+      "id": "e29f980d-e333-439d-8fb1-87fdbf4972ec",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn:nth-child(9)",
+      "targets": [
+        ["css=.btn:nth-child(9)", "css:finder"],
+        ["xpath=//input[@value='Entra']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[4]", "xpath:idRelative"],
+        ["xpath=//input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bbc8be37-7ce5-412a-902b-1cf3bcdc2570",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1269,854"
+    }, {
+      "id": "8de62982-0c14-43eb-981c-6184334d3f1f",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1269,854"
+    }, {
+      "id": "90d2d630-939b-4fb9-8f9e-110f28bbc81d",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1269,854"
+    }, {
+      "id": "9888ad6a-d2f9-4185-8810-32c2a5925d44",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Pagamenti verificati",
+      "targets": [
+        ["linkText=Pagamenti verificati", "linkText"],
+        ["css=a:nth-child(83)", "css:finder"],
+        ["xpath=//a[contains(text(),'Pagamenti verificati')]", "xpath:link"],
+        ["xpath=//a[contains(@href, 'coursePaymentList')]", "xpath:href"],
+        ["xpath=//a[31]", "xpath:position"],
+        ["xpath=//a[contains(.,'Pagamenti verificati')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "eaa70a61-7c02-4a01-a51f-76cd8264240b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Esamina",
+      "targets": [
+        ["linkText=Esamina", "linkText"],
+        ["css=tr:nth-child(2) > .cell:nth-child(3) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Esamina')]", "xpath:link"],
+        ["xpath=//a[contains(@href, 'coursePayment?cpId=63006')]", "xpath:href"],
+        ["xpath=//td[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Esamina')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0c356b24-45a7-4e58-85f8-1c297a3c3e99",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=2026 - 2228",
+      "targets": [
+        ["linkText=2026 - 2228", "linkText"],
+        ["css=tr:nth-child(2) > .cell:nth-child(5) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'2026 - 2228')]", "xpath:link"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[2]/td[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'invoiceView?id=2228&year=2026')]", "xpath:href"],
+        ["xpath=//td[4]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'2026 - 2228')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "aaaa6c53-07ce-4635-9d5a-e136f1728057",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Visualizza file",
+      "targets": [
+        ["linkText=Visualizza file", "linkText"],
+        ["css=a:nth-child(6)", "css:finder"],
+        ["xpath=//a[contains(text(),'Visualizza file')]", "xpath:link"],
+        ["xpath=//a[contains(@href, 'coursePaymentFileView?aId=898&fId=64c4c19a-81e7-429b-b694-e80a812d9a3d')]", "xpath:href"],
+        ["xpath=//td[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Visualizza file')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win3144",
+      "windowTimeout": 2000
+    }, {
+      "id": "8513627a-c824-4035-bc32-11716ad2e930",
+      "comment": "",
+      "command": "storeWindowHandle",
+      "target": "root",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "84e61945-4d4a-4314-86fd-4189782151c7",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win3144}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "023bd8b3-7b7a-4991-9b22-b2c048f5cdf0",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2e468691-2038-4015-a365-43e603d932e7",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${root}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "eab882a0-82df-49ee-915a-b43e3954e8b5",
+      "comment": "",
+      "command": "click",
+      "target": "id=check1",
+      "targets": [
+        ["id=check1", "id"],
+        ["name=check1", "name"],
+        ["css=#check1", "css:finder"],
+        ["xpath=//input[@id='check1']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[2]/td/input", "xpath:idRelative"],
+        ["xpath=//td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "88ad2079-a02b-4c33-90eb-697a31a1f485",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(3) > .cell:nth-child(2)",
+      "targets": [
+        ["css=tr:nth-child(3) > .cell:nth-child(2)", "css:finder"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[3]/td", "xpath:idRelative"],
+        ["xpath=//tr[3]/td", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3208d6e8-d779-41dc-bcbf-dbe3cb96afa9",
+      "comment": "",
+      "command": "click",
+      "target": "id=check2",
+      "targets": [
+        ["id=check2", "id"],
+        ["name=check2", "name"],
+        ["css=#check2", "css:finder"],
+        ["xpath=//input[@id='check2']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[3]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[3]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "527bd280-c3bb-42ef-8b69-9917b40eb2ef",
+      "comment": "",
+      "command": "click",
+      "target": "id=check3",
+      "targets": [
+        ["id=check3", "id"],
+        ["name=check3", "name"],
+        ["css=#check3", "css:finder"],
+        ["xpath=//input[@id='check3']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[4]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[4]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "acff9eba-b621-421b-b94c-f68b86edbbb8",
+      "comment": "",
+      "command": "click",
+      "target": "id=check4",
+      "targets": [
+        ["id=check4", "id"],
+        ["name=check4", "name"],
+        ["css=#check4", "css:finder"],
+        ["xpath=//input[@id='check4']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[5]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[5]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9634c426-9afa-4a29-ac0e-bc7fd3826609",
+      "comment": "",
+      "command": "click",
+      "target": "id=check5",
+      "targets": [
+        ["id=check5", "id"],
+        ["name=check5", "name"],
+        ["css=#check5", "css:finder"],
+        ["xpath=//input[@id='check5']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[6]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[6]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "662326ca-83ef-4b71-83ac-da7a81174a62",
+      "comment": "",
+      "command": "click",
+      "target": "id=check6",
+      "targets": [
+        ["id=check6", "id"],
+        ["name=check6", "name"],
+        ["css=#check6", "css:finder"],
+        ["xpath=//input[@id='check6']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[7]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[7]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "90b8f7b8-a8ae-4272-b0a9-ad8234c8cd87",
+      "comment": "",
+      "command": "click",
+      "target": "id=check7",
+      "targets": [
+        ["id=check7", "id"],
+        ["name=check7", "name"],
+        ["css=#check7", "css:finder"],
+        ["xpath=//input[@id='check7']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[8]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[8]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "61b65df1-86b3-41e1-815d-404121032500",
+      "comment": "",
+      "command": "click",
+      "target": "id=check8",
+      "targets": [
+        ["id=check8", "id"],
+        ["name=check8", "name"],
+        ["css=#check8", "css:finder"],
+        ["xpath=//input[@id='check8']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[9]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[9]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "31844ee3-a2c5-49d4-9d88-547b248dc7f5",
+      "comment": "",
+      "command": "click",
+      "target": "id=check9",
+      "targets": [
+        ["id=check9", "id"],
+        ["name=check9", "name"],
+        ["css=#check9", "css:finder"],
+        ["xpath=//input[@id='check9']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[10]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[10]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d44b86e-3dc0-46df-9a9b-01c9ae468acc",
+      "comment": "",
+      "command": "click",
+      "target": "id=check10",
+      "targets": [
+        ["id=check10", "id"],
+        ["name=check10", "name"],
+        ["css=#check10", "css:finder"],
+        ["xpath=//input[@id='check10']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[11]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[11]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5fb531bc-eb14-4a6a-b1a2-47b2996d805f",
+      "comment": "",
+      "command": "click",
+      "target": "id=f1",
+      "targets": [
+        ["id=f1", "id"],
+        ["css=#f1", "css:finder"],
+        ["xpath=//form[@id='f1']", "xpath:attributes"],
+        ["xpath=//form", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "006ccdb5-cd6e-4819-aed1-5179f0c24517",
+      "comment": "",
+      "command": "click",
+      "target": "id=f1",
+      "targets": [
+        ["id=f1", "id"],
+        ["css=#f1", "css:finder"],
+        ["xpath=//form[@id='f1']", "xpath:attributes"],
+        ["xpath=//form", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c39e7404-c4c6-4fc3-bfe2-60ba6416cb9a",
+      "comment": "",
+      "command": "chooseOkOnNextConfirmation",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "61bc0937-9daa-439a-9884-54aef3ca4c87",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn:nth-child(10)",
+      "targets": [
+        ["css=.btn:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='Procedi']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[5]", "xpath:idRelative"],
+        ["xpath=//input[5]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a490b57a-9382-4960-a79d-c8c0bed6bc07",
+      "comment": "",
+      "command": "assertConfirmation",
+      "target": "Procedere?",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c653b96-7671-435f-a008-d2f6efa02944",
+      "comment": "",
+      "command": "webdriverChooseOkOnVisibleConfirmation",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "83324548-2742-4488-90be-4833bccb4f9e",
+    "name": "Associazione bonifico a fattura",
+    "commands": [{
+      "id": "234ec190-30f9-408d-a6cd-b1ae7111daa8",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.gestionaleaifes.it:8443/platform/a/index.htm",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f6930496-6e99-4b6c-a4cc-14de321ed153",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1240x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a4d5c4e5-bba2-4437-b2cf-91dc776ab819",
+      "comment": "",
+      "command": "type",
+      "target": "id=ps",
+      "targets": [
+        ["id=ps", "id"],
+        ["css=#ps", "css:finder"],
+        ["xpath=//input[@id='ps']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "010813"
+    }, {
+      "id": "e530437b-fabc-47e1-a2a9-31d7139f9f43",
+      "comment": "",
+      "command": "type",
+      "target": "id=uid",
+      "targets": [
+        ["id=uid", "id"],
+        ["name=username", "name"],
+        ["css=#uid", "css:finder"],
+        ["xpath=//input[@id='uid']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "roxanab"
+    }, {
+      "id": "3b45b104-4f5b-4950-86df-2f2c5ada5347",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn:nth-child(9)",
+      "targets": [
+        ["css=.btn:nth-child(9)", "css:finder"],
+        ["xpath=//input[@value='Entra']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[4]", "xpath:idRelative"],
+        ["xpath=//input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "76f9a757-98ca-47fe-bd1b-703e50f4f7fa",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Per affiliato",
+      "targets": [
+        ["linkText=Per affiliato", "linkText"],
+        ["css=a:nth-child(159)", "css:finder"],
+        ["xpath=//a[contains(text(),'Per affiliato')]", "xpath:link"],
+        ["xpath=//a[contains(@href, 'affiliateInvoices')]", "xpath:href"],
+        ["xpath=//a[55]", "xpath:position"],
+        ["xpath=//a[contains(.,'Per affiliato')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "93450d1f-15b6-4c9e-81e6-5987ab7666ee",
+      "comment": "",
+      "command": "select",
+      "target": "id=aId",
+      "targets": [],
+      "value": "label="
+    }, {
+      "id": "7a3855ec-7e66-4335-8d49-ee8996c58d3d",
+      "comment": "",
+      "command": "click",
+      "target": "css=#aId > option:nth-child(1)",
+      "targets": [
+        ["css=#aId > option:nth-child(1)", "css:finder"],
+        ["xpath=//option[@value='']", "xpath:attributes"],
+        ["xpath=//select[@id='aId']/option", "xpath:idRelative"],
+        ["xpath=//option", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4284f5aa-e054-4d77-9c6a-b8ae6534686f",
+      "comment": "",
+      "command": "select",
+      "target": "id=aId",
+      "targets": [],
+      "value": "label=ANNALISA ROSSI"
+    }, {
+      "id": "368ba38e-3017-45fe-a3bb-6b43a52fad5e",
+      "comment": "",
+      "command": "select",
+      "target": "id=aId",
+      "targets": [],
+      "value": "label=AC CONSULTING S.R.L.S."
+    }, {
+      "id": "c99dc460-5b90-4bc1-8453-3e355dacdbff",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//input[@value='Cerca']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cb99227e-0918-4d9e-9275-63c70723ddf6",
+      "comment": "",
+      "command": "click",
+      "target": "id=check1",
+      "targets": [
+        ["id=check1", "id"],
+        ["name=check1", "name"],
+        ["css=#check1", "css:finder"],
+        ["xpath=//input[@id='check1']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/table/tbody/tr[2]/td/input", "xpath:idRelative"],
+        ["xpath=//tr[2]/td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3619b829-2b32-4f44-8aef-b4e95350b2ca",
+      "comment": "",
+      "command": "click",
+      "target": "name=upfile",
+      "targets": [
+        ["name=upfile", "name"],
+        ["css=.textform:nth-child(6)", "css:finder"],
+        ["xpath=//input[@name='upfile']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[3]", "xpath:idRelative"],
+        ["xpath=//form/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a77c49c-10f4-4d53-8992-fe3ff3679a87",
+      "comment": "",
+      "command": "type",
+      "target": "name=upfile",
+      "targets": [
+        ["name=upfile", "name"],
+        ["css=.textform:nth-child(6)", "css:finder"],
+        ["xpath=//input[@name='upfile']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[3]", "xpath:idRelative"],
+        ["xpath=//form/input[3]", "xpath:position"]
+      ],
+      "value": "C:\\fakepath\\64c4c19a-81e7-429b-b694-e80a812d9a3d.jpeg"
+    }, {
+      "id": "363fb9b9-8a67-478b-833f-b9a9256de48c",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1220,355"
+    }, {
+      "id": "1bcfc47f-da34-4749-8891-e13c3cbaae0a",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1220,355"
+    }, {
+      "id": "7f24b727-c498-4b0b-b28e-078136fe5fed",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1220,355"
+    }, {
+      "id": "57f8534b-04b4-4fc8-980f-a0029a3582f2",
+      "comment": "",
+      "command": "click",
+      "target": "id=cro",
+      "targets": [
+        ["id=cro", "id"],
+        ["name=cro", "name"],
+        ["css=#cro", "css:finder"],
+        ["xpath=//input[@id='cro']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[2]", "xpath:idRelative"],
+        ["xpath=//form/input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef234646-de84-4b5c-ae81-1a7039d003ae",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1217,6451"
+    }, {
+      "id": "c64dd6fd-7c46-4bf2-8644-953f90e8cb8e",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1217,6451"
+    }, {
+      "id": "0d2b99da-464d-4332-abd4-a3fcbce201b5",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1217,6451"
+    }, {
+      "id": "c5afa757-1ef1-4aac-81c8-23d1dce63769",
+      "comment": "",
+      "command": "type",
+      "target": "id=cro",
+      "targets": [
+        ["id=cro", "id"],
+        ["name=cro", "name"],
+        ["css=#cro", "css:finder"],
+        ["xpath=//input[@id='cro']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[2]", "xpath:idRelative"],
+        ["xpath=//form/input[2]", "xpath:position"]
+      ],
+      "value": "NO"
+    }, {
+      "id": "60a2c1e0-65cc-4e6f-b45f-b5ea8647b789",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn:nth-child(12)",
+      "targets": [
+        ["css=.btn:nth-child(12)", "css:finder"],
+        ["xpath=//input[@value='Inserisci']", "xpath:attributes"],
+        ["xpath=//form[@id='f1']/input[4]", "xpath:idRelative"],
+        ["xpath=//form/input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "194ed5ae-97b9-45db-8084-f4cb1c6bcb5d",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0dac5885-ae3a-4e69-a764-e88844eef301"]
+  }],
+  "urls": ["https://www.gestionaleaifes.it:8443/"],
+  "plugins": []
+}

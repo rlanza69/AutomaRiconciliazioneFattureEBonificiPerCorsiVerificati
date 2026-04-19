@@ -1,0 +1,13 @@
+REPORT RICONCILIAZIONE - 20260413_092001
+
+
+--- Elaborazione: RUSCIANO ANTONIO ---
+   [Download] Fattura 1: fattura-2505.pdf
+   [Download] Bonifico: 5d26d105-de62-4798-9fed-139c744d9271.pdf
+📁 RUSCIANO ANTONIO - File salvati in: RUSCIANO_ANTONIO_20260413_091906
+   └─ Fase 2: Registrazione completata con successo.
+✅ RUSCIANO ANTONIO - REGISTRATO CORRETTAMENTE
+
+--- Elaborazione: BOI STEFANO ---
+   [Download] Bonifico: 5cf48618-90cd-406b-b168-0a8b601e4ec6.pdf
+❌ BOI STEFANO - Fallito: Errore: File non trovati nella cartella temporanea BOI_STEFANO_20260413_091941

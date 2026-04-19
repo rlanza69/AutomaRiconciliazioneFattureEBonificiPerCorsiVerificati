@@ -1,0 +1,14 @@
+REPORT RICONCILIAZIONE - 20260413_083042
+
+
+--- Elaborazione: RUSCIANO ANTONIO ---
+   [Download] Fattura 1: fattura-2505.pdf
+   [Download] Bonifico: 5d26d105-de62-4798-9fed-139c744d9271.pdf
+❌ RUSCIANO ANTONIO - Fallito: Discrepanza importi.
+
+--- Elaborazione: BOI STEFANO ---
+   [Download] Fattura 1: fattura-2503.pdf
+   [Download] Bonifico: 40a9f316-af8f-404e-90b3-e98bf49e20f3.pdf
+📁 BOI STEFANO - File salvati in: BOI_STEFANO_20260413_083008
+   └─ Fase 2: Registrazione completata con successo.
+✅ BOI STEFANO - REGISTRATO CORRETTAMENTE
